@@ -1,25 +1,14 @@
+hello skibidi slices this is a mod for neoforge 1.21.1 that adds the windbag you see in epic the musical, this mod is compatible with living wind, weather2, and aeroweather, heres a road map of what I want to add
 
-Installation information
-=======
+basic windbag capabilities ✅️
+disguising windbag ♻️
+(.. windbag being able to disguise itself as a bag with diamonds, gold, and emeralds, ect...)
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+Compatibility with custom lair of scylla mod ❌️
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+windbag storm timer ❌️
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+windbag durability ❌️
+(... as the storm is released the durability goes down until the storm is fully released and emptying windbag...)
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
-
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+windbag drowsy effect ❌️
