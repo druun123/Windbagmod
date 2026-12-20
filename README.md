@@ -12,3 +12,6 @@ windbag durability ❌️
 (... as the storm is released the durability goes down until the storm is fully released and emptying windbag...)
 
 windbag drowsy effect ❌️
+
+you compile this into a .jar file by either downloading it and Java 21 to build the .jar on your pc or you can make a codespace and enter (gradlew clean build)
+and go to libs to find your newly compiled .jar file
